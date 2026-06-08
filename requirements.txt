@@ -1,0 +1,8 @@
+copernicusmarine>=2.3.0
+xarray>=2024.7.0
+netCDF4
+h5netcdf
+numpy
+pandas
+matplotlib
+jupyterlab
